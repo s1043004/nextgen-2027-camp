@@ -1,0 +1,12 @@
+{
+  "name": "nextgen-2027-camp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A phone-first training tracker for a 36-week no-gi BJJ competition camp",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

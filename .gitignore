@@ -1,0 +1,17 @@
+# Personal records: never publish them
+nextgen27-backup-*
+*backup*.json
+*profile*.json
+
+# Books are under copyright
+*.epub
+*.pdf
+*.mobi
+
+# Tools and systems
+node_modules/
+__pycache__/
+.claude/
+.DS_Store
+Thumbs.db
+desktop.ini
